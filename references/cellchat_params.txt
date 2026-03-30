@@ -1,0 +1,44 @@
+# CellChat pipeline parameters
+# Use with:
+# bash scripts/run_cellchat_in_env.sh --input <h5ad> --output <output_dir> --fig <fig_dir> --params <this_file> --setup auto
+# or
+# bash scripts/run_cellchat_in_env.sh --cellchat-rds <cellchat_object.rds> --output <output_dir> --fig <fig_dir> --params <this_file> --setup auto
+
+# Runtime environment declaration (WSL/Linux)
+# Leave unset to use the default self-contained location:
+# <skill_root>/_runtime/
+# runtime_mamba_root_prefix =
+# runtime_conda_pkgs_dirs =
+# runtime_env_prefix =
+# runtime_r_libs_user =
+
+# Setup behavior: yes / no / auto
+setup_mode = auto
+
+# Data and analysis controls
+species = human
+group_col = auto
+seurat_assay = auto
+# Optional: when input is .RData/.rda with multiple Seurat objects, set object name.
+seurat_rdata_object =
+expr_layer = auto
+max_cells = 20000
+random_seed = 123
+min_cells_per_group = 15
+db_subset = all
+cellchat_raw_use = true
+
+# Plot controls
+max_groups_for_plot = 12
+top_n_edges = 40
+top_n_lr = 30
+top_n_pathways = 20
+x_angle_default = 45
+x_angle_dense = 30
+dense_label_threshold = 12
+
+# Behavior controls
+force_overwrite = true
+pmel_focus_analysis = true
+pmel_focus_group = PMEL_high
+pmel_group_regex = ^PMEL_

@@ -1,0 +1,19 @@
+# Linux env parameters for this skill (WSL paths)
+# Run:
+# bash scripts/setup_linux_env.sh --params references/linux_env_params.txt
+
+# Leave runtime paths unset to use the default self-contained location:
+# <skill_root>/_runtime/
+# Uncomment and override only if you want to place caches/envs elsewhere.
+# mamba_root_prefix =
+# conda_pkgs_dirs =
+# env_prefix =
+# r_libs_user =
+# pip_cache_dir =
+
+# Package list file (relative to skill root or absolute path)
+r_packages_file = references/r_packages.txt
+
+# CellChat repo fallback order is handled in install_r_packages.R
+cellchat_repo = jinworks/CellChat
+cran_mirror = https://cloud.r-project.org

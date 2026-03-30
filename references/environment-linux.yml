@@ -1,0 +1,37 @@
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - pip
+  - anndata
+  - pandas
+  - numpy
+  - scipy
+  - h5py
+  - matplotlib
+  - r-base=4.3
+  - r-matrix
+  - r-data.table
+  - r-ggplot2
+  - r-dplyr
+  - r-stringr
+  - r-igraph
+  - r-curl
+  - r-xml2
+  - r-httr
+  - r-nmf
+  - r-circlize
+  - r-ggalluvial
+  - r-svglite
+  - r-remotes
+  - r-seuratobject
+  - r-future
+  - r-future.apply
+  - r-pbapply
+  - bioconductor-biobase
+  - bioconductor-biocneighbors
+  - bioconductor-complexheatmap
+  - libxml2
+  - libcurl
+  - openssl

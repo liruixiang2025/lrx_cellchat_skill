@@ -1,0 +1,17 @@
+Matrix
+data.table
+ggplot2
+dplyr
+stringr
+future
+future.apply
+pbapply
+igraph
+NMF
+circlize
+ComplexHeatmap
+ggalluvial
+BiocManager
+remotes
+SeuratObject
+CellChat

@@ -1,0 +1,4 @@
+interface:
+  display_name: "CellChat 分析"
+  short_description: "单细胞 CellChat 通讯分析与可视化（Linux D盘环境）"
+  default_prompt: "运行 CellChat 分析，必要时创建环境并输出图与中文说明。"
